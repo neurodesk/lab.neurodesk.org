@@ -9,4 +9,4 @@ Neurodesk Lab
 
 To get access to Neurodesk Lab please contact us at mail.neurodesk@gmail.com and let us know how many resources you need. Prices vary depending on resources and usage pattern and we can support custom setups.
 
->  See [Neurodesk.org](https://www.neurodesk.org/docs/neurodesktop/getting-started/play) for information on the Neurodesk project
+>  See [Neurodesk.org](https://neurodesk.org/getting-started/hosted/play/) for information on the Neurodesk project

@@ -1,1 +1,1 @@
-# play.neurodesk.org
+# lab.neurodesk.org
